@@ -11,21 +11,20 @@ To create a clean, integrated "sandwich" design where the CYD is powered by two 
 ### Hardware
 * The CYD: [ESP32-2432S028R (2.8-inch display).](https://s.click.aliexpress.com/e/_c3tIfA3F)
 
-* Battery Shield: [Dual 18650 Lithium Battery Shield.](https://s.click.aliexpress.com/e/_c3M0opFf)
+* Battery Shield: [Dual 18650 Lithium Battery Shield.](https://s.click.aliexpress.com/e/_c3nQWsNH)
 
 * Batteries: 2x 18650 Li-ion cells.
 
 * Connectors: [90 degree single row pin header.](https://s.click.aliexpress.com/e/_c4TqOqTD)
 
-* Fasteners: [M3 Screw kit](https://s.click.aliexpress.com/e/_c3E8lDWH) and [M3 Standoff kit](https://s.click.aliexpress.com/e/_c3tIfA3F).
+* Fasteners: [M3 Screw kit](https://s.click.aliexpress.com/e/_c3E8lDWH) and [M3 Standoff kit](https://s.click.aliexpress.com/e/_c3lNKUeX).
 
 * GPS module: [NEO-6M GPS module with Antenne](https://s.click.aliexpress.com/e/_c3nQWsNH)
  
-
 ### Tools & Resources
 * 3D Printer: To print the custom mounting bracket.
 
-** STL Files: Download the STL from this repo.
+* STL Files: Download the STL from this repo.
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/60652164-a23b-4379-83f4-d54d49e6706e" />
 
