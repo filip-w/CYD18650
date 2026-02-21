@@ -1,2 +1,58 @@
-# CYD18650
-Cheap Yellow Display CYD 2 Way 18650 Shield
+## Portable Power for Your CYD: The 2-Way 18650 Shield Mod
+The ESP32-2432S028R, affectionately known in the maker community as the Cheap Yellow Display (CYD), is an incredible value-for-money touchscreen development board. However, its biggest drawback is portability. To make it truly "mobile," you need a reliable power source.
+
+In this guide, we’ll walk through how to mount a dual 18650 battery shield to the back of the CYD, creating a chunky but powerful handheld IoT device.
+
+### The Goal
+To create a clean, integrated "sandwich" design where the CYD is powered by two 18650 batteries, providing hours (or even days) of runtime, complete with a physical power switch and USB charging.
+
+## 🛠 Supplies Needed
+### Hardware
+* The CYD: ESP32-2432S028R (2.8-inch display).
+
+* Battery Shield: Dual 18650 Lithium Battery Shield (V8 or similar).
+
+* Batteries: 2x 18650 Li-ion cells.
+
+* Connectors: 2-pin JST-PH 2.0mm connector (to plug into the CYD's power port).
+
+* Fasteners: M3 screws (various lengths) and brass inserts (optional but recommended).
+
+### Tools & Resources
+* 3D Printer: To print the custom mounting bracket.
+
+** STL Files: Download from the original Instructable or Printables.
+
+## Step 1: 3D Printing the Mount
+The secret to this build is the 3D-printed middle frame. It acts as a spacer and mounting point between the CYD and the battery shield.
+
+1. Material: PLA, PETG, or ABS.
+
+2. Settings: 0.2mm layer height with 20% infill is sufficient.
+
+3. Orientation: Print with the flat side down to avoid needing excessive supports.
+
+### Step 2: Preparing the Wiring
+1. The CYD usually comes with a small 2-pin JST-PH power cable. We need to connect this to the output of the battery shield.
+
+2. Identify and connect the 5V and GND output pads on the battery shield.
+
+3. Important: Double-check your polarity with a multimeter before plugging it into the CYD! Reversed polarity will kill the ESP32 instantly.
+
+### Step 3: Assembly
+1. Now, let's stack the components.
+
+2. Insert the Batteries: Place your 18650 cells into the shield. Ensure the orientation is correct (+ to +).
+
+3. Mount the Shield: Use M3 screws to attach the battery shield to the 3D-printed bracket.
+
+4. Connect Power: Plug the JST connector into the power input port on the back of the CYD (usually labeled CN1).
+
+5. Final Sandwich: Secure the CYD to the other side of the 3D-printed bracket. If you used brass heat-set inserts in the plastic, this will be very sturdy. If not, small self-tapping screws will work.
+
+### Step 4: Software and Testing
+Flip the switch on the side of the battery shield. Your CYD should spring to life!
+
+If you are looking for code to run on your new portable device, the LVGL library is the gold standard for creating beautiful user interfaces on this hardware.
+I myself use **Marauder** firmware for CYD, CYM
+
