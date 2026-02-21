@@ -5,6 +5,7 @@ In this guide, we’ll walk through how to mount a dual 18650 battery shield to 
 
 ### The Goal
 To create a clean, integrated "sandwich" design where the CYD is powered by two 18650 batteries, providing hours (or even days) of runtime, complete with a physical power switch and USB charging.
+![20251226_133645](https://github.com/user-attachments/assets/bbb03a3c-f887-4785-9ebb-8f7c2e42b20e)
 
 ## 🛠 Supplies Needed
 ### Hardware
@@ -21,7 +22,10 @@ To create a clean, integrated "sandwich" design where the CYD is powered by two 
 ### Tools & Resources
 * 3D Printer: To print the custom mounting bracket.
 
-** STL Files: Download from the original Instructable or Printables.
+** STL Files: Download the STL from this repo.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/60652164-a23b-4379-83f4-d54d49e6706e" />
+
 
 ## Step 1: 3D Printing the Mount
 The secret to this build is the 3D-printed middle frame. It acts as a spacer and mounting point between the CYD and the battery shield.
@@ -38,6 +42,7 @@ The secret to this build is the 3D-printed middle frame. It acts as a spacer and
 2. Identify and connect the 5V and GND output pads on the battery shield.
 
 3. Important: Double-check your polarity with a multimeter before plugging it into the CYD! Reversed polarity will kill the ESP32 instantly.
+![20251226_113431](https://github.com/user-attachments/assets/cdd94082-c99b-47b7-a1ee-5a0cab8b8ac1)
 
 ### Step 3: Assembly
 1. Now, let's stack the components.
@@ -45,14 +50,18 @@ The secret to this build is the 3D-printed middle frame. It acts as a spacer and
 2. Insert the Batteries: Place your 18650 cells into the shield. Ensure the orientation is correct (+ to +).
 
 3. Mount the Shield: Use M3 screws to attach the battery shield to the 3D-printed bracket.
+![20251226_113508](https://github.com/user-attachments/assets/a7853bd4-7eba-4302-81ba-882d13518cd4)
 
-4. Connect Power: Plug the JST connector into the power input port on the back of the CYD (usually labeled CN1).
+5. Connect Power: Plug the JST connector into the power input port on the back of the CYD (usually labeled CN1).
 
-5. Final Sandwich: Secure the CYD to the other side of the 3D-printed bracket. If you used brass heat-set inserts in the plastic, this will be very sturdy. If not, small self-tapping screws will work.
+6. Final Sandwich: Secure the CYD to the other side of the 3D-printed bracket. If you used brass heat-set inserts in the plastic, this will be very sturdy. If not, small self-tapping screws will work.
+![20251226_133725](https://github.com/user-attachments/assets/fc494ab4-e09b-4f2c-b630-4ea14f3690cb)
+![20251226_133737](https://github.com/user-attachments/assets/87486d52-4c92-4f9b-8040-b92a347cf669)
 
 ### Step 4: Software and Testing
-Flip the switch on the side of the battery shield. Your CYD should spring to life!
+Press the switch on the side of the battery shield. Your CYD should spring to life!
 
 If you are looking for code to run on your new portable device, the LVGL library is the gold standard for creating beautiful user interfaces on this hardware.
-I myself use **Marauder** firmware for CYD, CYM
+
+I myself use **Marauder** firmware for CYD, **CYM**, Cheap Yellow Marauder.
 
