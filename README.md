@@ -4,20 +4,23 @@ The ESP32-2432S028R, affectionately known in the maker community as the Cheap Ye
 In this guide, we’ll walk through how to mount a dual 18650 battery shield to the back of the CYD, creating a chunky but powerful handheld IoT device.
 
 ### The Goal
-To create a clean, integrated "sandwich" design where the CYD is powered by two 18650 batteries, providing hours (or even days) of runtime, complete with a physical power switch and USB charging.
+To create a clean, integrated "sandwich" design where the CYD is powered by two 18650 batteries, providing hours of runtime, complete with a physical power switch and USB charging.
 ![20251226_133645](https://github.com/user-attachments/assets/bbb03a3c-f887-4785-9ebb-8f7c2e42b20e)
 
 ## 🛠 Supplies Needed
 ### Hardware
-* The CYD: ESP32-2432S028R (2.8-inch display).
+* The CYD: [ESP32-2432S028R (2.8-inch display).](https://s.click.aliexpress.com/e/_c3tIfA3F)
 
-* Battery Shield: Dual 18650 Lithium Battery Shield (V8 or similar).
+* Battery Shield: [Dual 18650 Lithium Battery Shield.](https://s.click.aliexpress.com/e/_c3M0opFf)
 
 * Batteries: 2x 18650 Li-ion cells.
 
-* Connectors: 2-pin JST-PH 2.0mm connector (to plug into the CYD's power port).
+* Connectors: [90 degree single row pin header.](https://s.click.aliexpress.com/e/_c4TqOqTD)
 
-* Fasteners: M3 screws (various lengths) and brass inserts (optional but recommended).
+* Fasteners: [M3 Screw kit](https://s.click.aliexpress.com/e/_c3E8lDWH) and [M3 Standoff kit](https://s.click.aliexpress.com/e/_c3tIfA3F).
+
+* GPS module: [NEO-6M GPS module with Antenne](https://s.click.aliexpress.com/e/_c3nQWsNH)
+ 
 
 ### Tools & Resources
 * 3D Printer: To print the custom mounting bracket.
@@ -64,4 +67,12 @@ Press the switch on the side of the battery shield. Your CYD should spring to li
 If you are looking for code to run on your new portable device, the LVGL library is the gold standard for creating beautiful user interfaces on this hardware.
 
 I myself use **Marauder** firmware for CYD, **CYM**, Cheap Yellow Marauder.
+
+## GPS version
+This mounting bracket gives you the option to add a NEO-6M GPS module. 
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/97cbc6c6-5b63-4485-84b2-0602c7cebba9" />
+
+Mount the GPS module with a couple of standoffs and wire it via the serial interface.
+![20260221_081827](https://github.com/user-attachments/assets/f2549fe6-45fe-4510-925c-b9921287fd10)
+![20260221_081849](https://github.com/user-attachments/assets/23cfdc96-7deb-42c2-ac62-687346edbcf0)
 
