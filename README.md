@@ -8,18 +8,15 @@ To create a clean, integrated "sandwich" design where the CYD is powered by two 
 ![20251226_133645](https://github.com/user-attachments/assets/bbb03a3c-f887-4785-9ebb-8f7c2e42b20e)
 
 ## 🛠 Supplies Needed
-### Hardware
-* The CYD: [ESP32-2432S028R (2.8-inch display).](https://s.click.aliexpress.com/e/_c3tIfA3F)
-
-* Battery Shield: [Dual 18650 Lithium Battery Shield.](https://s.click.aliexpress.com/e/_c3nQWsNH)
-
-* Batteries: 2x 18650 Li-ion cells.
-
-* Connectors: [90 degree single row pin header.](https://s.click.aliexpress.com/e/_c4TqOqTD)
-
-* Fasteners: [M3 Screw kit](https://s.click.aliexpress.com/e/_c3E8lDWH) and [M3 Standoff kit](https://s.click.aliexpress.com/e/_c3lNKUeX).
-
-* GPS module: [NEO-6M GPS module with Antenne](https://s.click.aliexpress.com/e/_c3nQWsNH)
+### Hardware Breakdown
+| Component | Function | Link |
+| ------------- | ------------- | ------------- |
+| The CYD | ESP32-2432S028R (2.8-inch display) | [Link](https://s.click.aliexpress.com/e/_c3tIfA3F) |
+| Battery Shield| Dual 18650 Lithium Battery Shield | [Link](https://s.click.aliexpress.com/e/_c3whpHlh) |
+| Batteries| 2x 18650 Li-ion cells | |
+| Connectors | 90 degree single row pin header | [Link](https://s.click.aliexpress.com/e/_c4TqOqTD) |
+| Fasteners |M3 Screw kit and M3 Standoff kit | [Screws](https://s.click.aliexpress.com/e/_c3E8lDWH) and [Standoffs](https://s.click.aliexpress.com/e/_c3lNKUeX)|
+| GPS module | NEO-6M GPS module with Antenna | [Link](https://s.click.aliexpress.com/e/_c3nQWsNH) |
  
 ### Tools & Resources
 * 3D Printer: To print the custom mounting bracket.
